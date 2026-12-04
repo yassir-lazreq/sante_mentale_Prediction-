@@ -1,5 +1,9 @@
 # 🧠 Student Mental Health Risk Prediction
 
+## Overview
+
+Multi-class classification on a 2,000-row, 17-column simulated student survey dataset, with documented schema, missing-value handling, and an explicit ethical-use disclaimer.
+
 > A structured, multi-feature classification dataset for predicting mental health risk levels among university students.
 
 ---
