@@ -27,6 +27,7 @@ models/*.pkl
 models/*.joblib
 models/*.h5
 models/*.onnx
+!models/model.joblib
 app/*.log
 dag/*.log
 logs/
